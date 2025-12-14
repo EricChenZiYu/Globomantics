@@ -1,0 +1,46 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Library</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UseWPF>true</UseWPF>
+		<PackOnPostBuild Condition="'$(PackOnPostBuild)' == ''">true</PackOnPostBuild>
+		<NuGetDrop Condition="'$(NuGetDrop)' == ''">$(MSBuildThisFileDirectory)..\artifacts\nuget\</NuGetDrop>
+		<NuGetDropNormalized>$([System.IO.Path]::TrimEndingDirectorySeparator('$(NuGetDrop)'))\</NuGetDropNormalized>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Page Remove="Themes\Globomantics.UI.WPF.xaml" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="Themes\Globomantics.UI.WPF.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</None>
+	</ItemGroup>
+
+	<PropertyGroup Condition="'$(Configuration)' == 'Release'">
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<PackageOutputPath>$(OutputPath)</PackageOutputPath>
+		<PackageId>Globomantics.UI.WPF</PackageId>
+		<Authors>Globomantics</Authors>
+		<RepositoryUrl Condition="'$(RepositoryUrl)' == ''">https://github.com/Globomantics/Globomantics.UI.WPF</RepositoryUrl>
+		<PackageReadmeFile>README.nuget.md</PackageReadmeFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="README.nuget.md" Pack="true" PackagePath="/" />
+	</ItemGroup>
+
+	<Target Name="PackAndCopy" AfterTargets="Build" Condition="'$(Configuration)' == 'Release' and '$(PackOnPostBuild)' == 'true'">
+		<MakeDir Directories="$(NuGetDropNormalized)" />
+		<ItemGroup>
+			<PackArtifacts Include="$(PackageOutputPath)*.nupkg" />
+		</ItemGroup>
+		<Message Text="Copying packages to $(NuGetDropNormalized) : @(PackArtifacts)" Importance="High" />
+		<Copy SourceFiles="@(PackArtifacts)" DestinationFolder="$(NuGetDropNormalized)" SkipUnchangedFiles="false" />
+	</Target>
+
+</Project>
