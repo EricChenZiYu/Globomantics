@@ -3,7 +3,7 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:gui="clr-namespace:Globomantics.UI.WPF.Controls">
 
-    <ControlTemplate x:Key="IconAdd" TargetType="{x:Type gui:XamlImage}">
+    <ControlTemplate x:Key="Icon_Add" TargetType="{x:Type gui:XamlImage}">
         <Viewbox>
             <Canvas
                 Width="32"
@@ -15,7 +15,7 @@
         </Viewbox>
     </ControlTemplate>
 
-    <ControlTemplate x:Key="IconClose" TargetType="{x:Type gui:XamlImage}">
+    <ControlTemplate x:Key="Icon_Close" TargetType="{x:Type gui:XamlImage}">
         <Viewbox>
             <Canvas
                 Width="32"
@@ -27,7 +27,7 @@
         </Viewbox>
     </ControlTemplate>
 
-    <ControlTemplate x:Key="IconDelete" TargetType="{x:Type gui:XamlImage}">
+    <ControlTemplate x:Key="Icon_Delete" TargetType="{x:Type gui:XamlImage}">
         <Viewbox>
             <Canvas
                 Width="32"
@@ -39,7 +39,7 @@
         </Viewbox>
     </ControlTemplate>
 
-    <ControlTemplate x:Key="IconExpand" TargetType="{x:Type gui:XamlImage}">
+    <ControlTemplate x:Key="Icon_Expand" TargetType="{x:Type gui:XamlImage}">
         <Viewbox>
             <Canvas
                 Width="32"
@@ -51,7 +51,7 @@
         </Viewbox>
     </ControlTemplate>
 
-    <ControlTemplate x:Key="IconLogo" TargetType="{x:Type gui:XamlImage}">
+    <ControlTemplate x:Key="Icon_Logo" TargetType="{x:Type gui:XamlImage}">
         <Viewbox>
             <Canvas
                 Width="32"
@@ -63,7 +63,7 @@
         </Viewbox>
     </ControlTemplate>
 
-    <ControlTemplate x:Key="IconMaximize" TargetType="{x:Type gui:XamlImage}">
+    <ControlTemplate x:Key="Icon_Maximize" TargetType="{x:Type gui:XamlImage}">
         <Viewbox>
             <Canvas
                 Width="32"
@@ -75,7 +75,7 @@
         </Viewbox>
     </ControlTemplate>
 
-    <ControlTemplate x:Key="IconMinimize" TargetType="{x:Type gui:XamlImage}">
+    <ControlTemplate x:Key="Icon_Minimize" TargetType="{x:Type gui:XamlImage}">
         <Viewbox>
             <Canvas
                 Width="32"
@@ -87,7 +87,7 @@
         </Viewbox>
     </ControlTemplate>
 
-    <ControlTemplate x:Key="IconRestore" TargetType="{x:Type gui:XamlImage}">
+    <ControlTemplate x:Key="Icon_Restore" TargetType="{x:Type gui:XamlImage}">
         <Viewbox>
             <Canvas
                 Width="32"
@@ -99,7 +99,7 @@
         </Viewbox>
     </ControlTemplate>
 
-    <ControlTemplate x:Key="IconTeRex" TargetType="{x:Type gui:XamlImage}">
+    <ControlTemplate x:Key="Icon_TeRex" TargetType="{x:Type gui:XamlImage}">
         <Viewbox>
             <Canvas
                 Width="32"
@@ -111,7 +111,7 @@
         </Viewbox>
     </ControlTemplate>
 
-    <ControlTemplate x:Key="IconTheme" TargetType="{x:Type gui:XamlImage}">
+    <ControlTemplate x:Key="Icon_Theme" TargetType="{x:Type gui:XamlImage}">
         <Viewbox>
             <Canvas
                 Width="32"

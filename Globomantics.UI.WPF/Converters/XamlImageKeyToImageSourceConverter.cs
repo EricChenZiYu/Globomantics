@@ -46,7 +46,7 @@ namespace Globomantics.UI.WPF.Converters
             element.Arrange(new Rect(new Size(Width, Height)));
             var dpiScale = VisualTreeHelper.GetDpi(element);
             var rtb = new RenderTargetBitmap((int)element.ActualWidth, (int)element.ActualHeight,
-                dpiScale.PixelsPerInchX, dpiScale.PixelsPerInchY, PixelFormats.Bgra32);
+                dpiScale.PixelsPerInchX, dpiScale.PixelsPerInchY, PixelFormats.Pbgra32);
             rtb.Render(element);
             return rtb;
         }
