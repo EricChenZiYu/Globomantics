@@ -85,3 +85,37 @@ code
         - More targeted
         - More flexible
         - UI updates almost instantly
+
+Corner radius problem
+Button control does not have a corner radius property
+
+we could create a custom button control that derives from Button and add a corner radius property.
+
+that's a lot of work.
+
+attached properties can solve this problem easily.
+
+special dependency properties that can be attached to any element
+
+ We can extend the functionality of existing controls by using attached properties in our custom styles and control templates, and attached properties give us additional API to expose to developers, which gives them hooks to customize controls even further.
+
+There's a lot that you can do with attached properties to extend control styles, and by calling code in the property changed handler, you add new behaviors to controls.
+
+ The problem with FocusVisual is that it's inconsistent and sometimes can be overridden by other visual states, and we want to have a consistent keyboard focus, so we'll be removing this and replacing it with our own.
+
+
+Traditional Value Converters
+Have to be defined as XAML resources 
+before they can be used;
+Have limited flexibility with a single input 
+parameter
+
+By deriving our value converters from 
+MarkupExtension, we get ease of use and 
+flexibility!
+No longer have to be defined as XAML 
+resources before they can be used
+Can create an API to pass in named and 
+strong-typed properties
+We can create flexible and multi-use 
+converters!

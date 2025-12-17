@@ -11,13 +11,15 @@ namespace Dev
         public MainWindow()
         {
             InitializeComponent();
+            DataContext = this;
         }
 
-        private void ButtonBase_OnClick(object sender, RoutedEventArgs e)
+        private void OnClick(object sender, RoutedEventArgs e)
         {
             var theme = Theme.ThemeType == ThemeType.Light ? ThemeType.Dark : ThemeType.Light;
             Theme.LoadThemeType(theme);
-
         }
+
+        public string XamlImageKey { get; set; } = "Icon_TeRex";
     }
 }

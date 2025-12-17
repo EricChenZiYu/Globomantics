@@ -1,9 +1,7 @@
 ﻿using System.Windows;
-using System.Windows.Markup;
 
 namespace Globomantics.UI.WPF
 {
-    [MarkupExtensionReturnType(typeof(object))]
     public sealed class ThemeResourceExtension : DynamicResourceExtension
     {
         public ThemeResourceExtension()
